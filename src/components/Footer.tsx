@@ -151,7 +151,7 @@ export default function Footer() {
         <div className="footer-bottom">
           <p>
             © 2025 TrevTech Solutions. All Rights Reserved. |{' '}
-            <Link href="#" style={{ color: 'rgba(255, 255, 255, 0.5)', textDecoration: 'none' }}>
+            <Link href="/pesawhiz-privacy" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.5)', textDecoration: 'none' }}>
               Privacy Policy
             </Link>{' '}
             |{' '}
