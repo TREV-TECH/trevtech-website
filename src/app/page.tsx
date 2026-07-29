@@ -189,10 +189,10 @@ export default function Home() {
             <div className="product-eyebrow">PRODUCT OF THE WEEK</div>
             <h2>Meet DukaKe &mdash; Point of Sale, Simplified</h2>
             <p>
-              DukaKe POS is our flagship point-of-sale platform, built for
-              Kenyan retailers, SACCOs, and cooperatives. It&apos;s live proof
-              of what our fintech and mobile development teams can build
-              for your business too.
+              DukaKe is a smart point-of-sale system built for every Kenyan
+              business &mdash; process sales and M-Pesa payments in seconds,
+              track inventory in real time, and view your reports from
+              anywhere with secure cloud sync.
             </p>
             <ul className="product-features product-features-centered">
               <li>Seamless M-Pesa &amp; mobile money integration</li>

@@ -1,6 +1,45 @@
 import Link from 'next/link';
 import Image from 'next/image';
 
+const PROJECTS = [
+  {
+    title: 'BidhaaBora',
+    description:
+      "A multi-vendor e-commerce marketplace connecting shoppers with trusted vendors across Africa — electronics, fashion, home goods, and more.",
+    platforms: ['Web', 'Android'],
+    url: 'https://www.bidhaabora.com/',
+    image: '/assets/images/portfolio-bidhaabora.jpg',
+    alt: 'BidhaaBora online marketplace homepage',
+  },
+  {
+    title: 'AfriStays',
+    description:
+      'A vacation rental booking platform for Africa with verified listings, instant booking, and secure payments for travelers and hosts.',
+    platforms: ['Web', 'Android'],
+    url: 'https://www.afristays.com/',
+    image: '/assets/images/portfolio-afristays.jpg',
+    alt: 'AfriStays vacation rental booking platform homepage',
+  },
+  {
+    title: 'DukaKe POS',
+    description:
+      'A smart point-of-sale system for Kenyan businesses — M-Pesa payments, real-time inventory, and cloud-synced sales reporting.',
+    platforms: ['Web', 'Android'],
+    url: 'https://www.dukake.com',
+    image: '/assets/images/dukake-banner.jpg',
+    alt: 'DukaKe point-of-sale dashboard and hardware',
+  },
+  {
+    title: 'Mozini',
+    description:
+      'An online gift shop delivering curated watches, jewelry, flowers, and personalized gifts across Kenya with nationwide delivery.',
+    platforms: ['Web'],
+    url: 'https://www.mozini.co.ke/',
+    image: '/assets/images/portfolio-mozini.jpg',
+    alt: 'Mozini online gift shop homepage',
+  },
+];
+
 export default function Portfolio() {
   return (
     <>
@@ -17,64 +56,30 @@ export default function Portfolio() {
         <div className="container">
           <h2 style={{ textAlign: 'center' }}>Featured Projects</h2>
           <p style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto' }}>
-            Explore our successful projects and see how we&apos;ve helped businesses
-            across various industries achieve their digital goals.
+            Real products we&apos;ve built and continue to run for businesses
+            across Kenya and East Africa.
           </p>
 
           <div className="portfolio-grid" style={{ marginTop: '40px' }}>
-            <div className="portfolio-item">
-              <Image src="/assets/images/ecomerce.jpg" alt="E-commerce Platform" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>E-commerce Platform</h3>
-                <p>Full-stack e-commerce solution with payment integration</p>
-                <Link href="#" className="btn">View Details</Link>
+            {PROJECTS.map((project) => (
+              <div className="portfolio-item" key={project.title}>
+                <div className="portfolio-item-image">
+                  <Image src={project.image} alt={project.alt} fill style={{ objectFit: 'cover' }} />
+                </div>
+                <div className="portfolio-overlay">
+                  <div className="portfolio-platforms">
+                    {project.platforms.map((platform) => (
+                      <span className="platform-badge" key={platform}>{platform}</span>
+                    ))}
+                  </div>
+                  <h3>{project.title}</h3>
+                  <p>{project.description}</p>
+                  <Link href={project.url} target="_blank" rel="noopener noreferrer" className="btn">
+                    Visit Site
+                  </Link>
+                </div>
               </div>
-            </div>
-
-            <div className="portfolio-item">
-              <Image src="/assets/images/mobilebanking.jpg" alt="Banking Mobile App" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>Banking Mobile App</h3>
-                <p>Secure mobile banking with biometric authentication</p>
-                <Link href="#" className="btn">View Details</Link>
-              </div>
-            </div>
-
-            <div className="portfolio-item">
-              <Image src="/assets/images/cyber.avif" alt="Cybersecurity Infrastructure" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>Security Infrastructure</h3>
-                <p>Enterprise security with real-time threat detection</p>
-                <Link href="#" className="btn">View Details</Link>
-              </div>
-            </div>
-
-            <div className="portfolio-item">
-              <Image src="/assets/images/health.avif" alt="Healthcare Portal" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>Healthcare Portal</h3>
-                <p>Patient management with telemedicine capabilities</p>
-                <Link href="#" className="btn">View Details</Link>
-              </div>
-            </div>
-
-            <div className="portfolio-item">
-              <Image src="/assets/images/supply.avif" alt="Supply Chain Management" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>Supply Chain System</h3>
-                <p>Blockchain-based tracking for transparency</p>
-                <Link href="#" className="btn">View Details</Link>
-              </div>
-            </div>
-
-            <div className="portfolio-item">
-              <Image src="/assets/images/ai.avif" alt="AI Customer Service" fill style={{ objectFit: 'cover' }} />
-              <div className="portfolio-overlay">
-                <h3>AI Customer Service</h3>
-                <p>Intelligent chatbot with NLP capabilities</p>
-                <Link href="#" className="btn">View Details</Link>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
