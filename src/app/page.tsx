@@ -185,58 +185,41 @@ export default function Home() {
       {/* DukaKe Product Spotlight */}
       <section className="product-spotlight" id="dukake">
         <div className="container">
-          <div className="product-spotlight-inner">
-            <div className="product-copy">
-              <div className="product-eyebrow">OUR PRODUCT</div>
-              <h2>Meet DukaKe &mdash; Point of Sale, Simplified</h2>
-              <p>
-                DukaKe POS is our flagship point-of-sale platform, built for
-                Kenyan retailers, SACCOs, and cooperatives. It&apos;s live proof
-                of what our fintech and mobile development teams can build
-                for your business too.
-              </p>
-              <ul className="product-features">
-                <li>Seamless M-Pesa &amp; mobile money integration</li>
-                <li>Real-time inventory &amp; sales reporting</li>
-                <li>Built for multi-branch Kenyan businesses</li>
-              </ul>
-              <a
-                href="https://www.dukake.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn product-cta"
-              >
-                Visit dukake.com
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="14" height="14">
-                  <path d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V32c0-17.7-14.3-32-32-32H352zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z" />
-                </svg>
-              </a>
-            </div>
+          <div className="product-copy product-copy-centered">
+            <div className="product-eyebrow">PRODUCT OF THE WEEK</div>
+            <h2>Meet DukaKe &mdash; Point of Sale, Simplified</h2>
+            <p>
+              DukaKe POS is our flagship point-of-sale platform, built for
+              Kenyan retailers, SACCOs, and cooperatives. It&apos;s live proof
+              of what our fintech and mobile development teams can build
+              for your business too.
+            </p>
+            <ul className="product-features product-features-centered">
+              <li>Seamless M-Pesa &amp; mobile money integration</li>
+              <li>Real-time inventory &amp; sales reporting</li>
+              <li>Built for multi-branch Kenyan businesses</li>
+            </ul>
+            <a
+              href="https://www.dukake.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn product-cta"
+            >
+              Visit dukake.com
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="14" height="14">
+                <path d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V32c0-17.7-14.3-32-32-32H352zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z" />
+              </svg>
+            </a>
+          </div>
 
-            <div className="product-mockup">
-              <div className="product-mockup-glow"></div>
-              <div className="product-mockup-badge">
-                Duka<span>Ke</span>
-              </div>
-              <p className="product-mockup-tagline">Point of Sale for Kenyan Businesses</p>
-              <div className="product-mockup-stats">
-                <div className="product-mockup-stat">
-                  <span className="bar" style={{ height: '60%' }}></span>
-                  <span className="bar" style={{ height: '85%' }}></span>
-                  <span className="bar" style={{ height: '45%' }}></span>
-                  <span className="bar" style={{ height: '95%' }}></span>
-                  <span className="bar" style={{ height: '70%' }}></span>
-                </div>
-                <div className="product-mockup-row">
-                  <span>Today&apos;s Sales</span>
-                  <strong>KES 48,250</strong>
-                </div>
-                <div className="product-mockup-row">
-                  <span>M-Pesa Payments</span>
-                  <strong>32 transactions</strong>
-                </div>
-              </div>
-            </div>
+          <div className="product-banner">
+            <Image
+              src="/assets/images/dukake-banner.jpg"
+              alt="DukaKe POS dashboard and hardware showing sales overview, inventory, and mobile money payment features"
+              width={1400}
+              height={683}
+              style={{ width: '100%', height: 'auto' }}
+            />
           </div>
         </div>
       </section>
