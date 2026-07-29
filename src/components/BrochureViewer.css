@@ -1,0 +1,200 @@
+.brochure-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.brochure-stage {
+  --panel-w: clamp(150px, 24vw, 250px);
+  position: relative;
+  width: calc(var(--panel-w) * 3);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow:
+    0 40px 70px rgba(10, 20, 40, 0.28),
+    0 12px 30px rgba(10, 20, 40, 0.18);
+  perspective: 2200px;
+  transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  background: #0b1220;
+}
+
+.brochure-stage.is-closed {
+  width: var(--panel-w);
+}
+
+.brochure-stage.is-closed:hover .brochure-flat {
+  transform: rotateY(-4deg);
+}
+
+.brochure-flat {
+  display: flex;
+  justify-content: flex-end;
+  perspective: 1600px;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.brochure-flat.is-flipping {
+  transform: rotateY(90deg) !important;
+}
+
+.brochure-panel {
+  flex: 0 0 var(--panel-w);
+  aspect-ratio: 600 / 1273;
+  background-repeat: no-repeat;
+  background-size: 300% 100%;
+  background-position-y: center;
+  position: relative;
+  transition: transform 0.85s cubic-bezier(0.34, 1.3, 0.64, 1);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.panel-0 {
+  transform-origin: 100% 50%;
+}
+
+.panel-1 {
+  transform-origin: 100% 50%;
+}
+
+.panel-1::before,
+.panel-2::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 16px;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.35), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.panel-0::after,
+.panel-1::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 16px;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.35), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.brochure-stage.is-closed .panel-0 {
+  transform: rotateY(-108deg);
+  transition-delay: 0ms;
+}
+
+.brochure-stage.is-closed .panel-1 {
+  transform: rotateY(-108deg);
+  transition-delay: 90ms;
+}
+
+.brochure-stage.is-open .panel-1 {
+  transform: rotateY(0deg);
+  transition-delay: 0ms;
+}
+
+.brochure-stage.is-open .panel-0 {
+  transform: rotateY(0deg);
+  transition-delay: 130ms;
+}
+
+.brochure-open-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(15, 20, 30, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: 100px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.brochure-open-btn:hover {
+  background: rgba(0, 102, 204, 0.85);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.brochure-open-ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 100px;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  animation: brochurePulse 2.2s ease-out infinite;
+}
+
+@keyframes brochurePulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.brochure-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.brochure-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.brochure-btn-download {
+  background: var(--gradient);
+}
+
+@media (max-width: 576px) {
+  /* Keep 3 unfolded panels (3 * --panel-w) within the viewport width so
+     opening the brochure never triggers horizontal page scroll. */
+  .brochure-stage {
+    --panel-w: clamp(84px, 26vw, 140px);
+  }
+
+  .brochure-controls {
+    gap: 10px;
+  }
+
+  .brochure-btn {
+    font-size: 14px;
+    padding: 11px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brochure-stage,
+  .brochure-flat,
+  .brochure-panel,
+  .brochure-open-btn {
+    transition-duration: 0.01ms !important;
+  }
+
+  .brochure-open-ring {
+    animation: none;
+  }
+}

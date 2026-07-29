@@ -2,45 +2,53 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import BrochureViewer from '@/components/BrochureViewer';
 import './home.css';
 
 export default function Home() {
-  const scrollToServices = () => {
-    document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <>
-      {/* Landing Section */}
-      <section className="quantum-nexus-zone">
-        <div className="cyber-mesh-overlay"></div>
-        <div className="particle-symphony-field">
+      {/* Hero Section */}
+      <section className="hero-main" id="home">
+        <div className="hero-grid-overlay"></div>
+        <div className="hero-particles">
           {[...Array(20)].map((_, i) => (
-            <div key={i} className="quantum-pixel"></div>
+            <div key={i} className="hero-particle"></div>
           ))}
         </div>
-        <div className="orbital-hypnosis-core"></div>
-        <div className="stellar-command-center">
-          <h1 className="cosmic-brand-matrix">Trev Tech</h1>
-          <p className="neural-tagline-stream">Raising Technological Standards</p>
-          <button className="plasma-action-pod" onClick={scrollToServices}>
-            Explore Solutions
-          </button>
-        </div>
-      </section>
-
-      {/* Hero Section */}
-      <section className="hero" id="home">
-        <div className="container">
-          <div className="hero-content">
-            <h1>Innovative Technology Solutions for the Digital Era</h1>
-            <p>
-              We build cutting-edge digital solutions that transform businesses
-              and create exceptional user experiences.
-            </p>
-            <div className="hero-buttons">
-              <Link href="/services" className="btn">Explore Services</Link>
-              <Link href="/contact" className="btn btn-outline">Get in Touch</Link>
+        <div className="hero-orb"></div>
+        <div className="hero-inner">
+          <div className="hero-eyebrow">
+            <span></span> Raising Technological Standards
+          </div>
+          <h1 className="hero-title">
+            Innovative Technology Solutions <span className="accent">for the Digital Era</span>
+          </h1>
+          <p className="hero-subtitle">
+            TrevTech Solutions builds cutting-edge digital products in web
+            development, cybersecurity, and fintech that transform businesses
+            across East Africa and beyond.
+          </p>
+          <div className="hero-btn-row">
+            <Link href="/services" className="btn">Explore Services</Link>
+            <Link href="/contact" className="btn btn-outline">Get in Touch</Link>
+          </div>
+          <div className="hero-stats-strip">
+            <div className="stat-item">
+              <div className="stat-number">20+</div>
+              <p>Projects Completed</p>
+            </div>
+            <div className="stat-item">
+              <div className="stat-number">50+</div>
+              <p>Happy Clients</p>
+            </div>
+            <div className="stat-item">
+              <div className="stat-number">99.9%</div>
+              <p>Uptime Guarantee</p>
+            </div>
+            <div className="stat-item">
+              <div className="stat-number">24/7</div>
+              <p>Support Available</p>
             </div>
           </div>
         </div>
@@ -77,25 +85,6 @@ export default function Home() {
                 providing ongoing support and scalable solutions that grow with
                 your business.
               </p>
-            </div>
-          </div>
-
-          <div className="stats">
-            <div className="stat-item">
-              <div className="stat-number">20+</div>
-              <p>Projects Completed</p>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">50+</div>
-              <p>Happy Clients</p>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">99.9%</div>
-              <p>Uptime Guarantee</p>
-            </div>
-            <div className="stat-item">
-              <div className="stat-number">24/7</div>
-              <p>Support Available</p>
             </div>
           </div>
         </div>
@@ -327,6 +316,28 @@ export default function Home() {
               <h3>Launch & Support</h3>
               <p>We ensure smooth deployment and provide ongoing maintenance.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Brochure Section */}
+      <section className="brochure-section" id="brochure">
+        <div className="container">
+          <div className="brochure-section-inner">
+            <div className="brochure-copy">
+              <h2>Get Our Company Brochure</h2>
+              <p>
+                Unfold our tri-fold brochure right here on the page &mdash;
+                flip through it just like the printed version, or grab the
+                PDF to share with your team.
+              </p>
+              <ul className="brochure-points">
+                <li>Overview of our services and the industries we serve</li>
+                <li>Why organizations across East Africa choose TrevTech</li>
+                <li>Direct contact details for starting your next project</li>
+              </ul>
+            </div>
+            <BrochureViewer />
           </div>
         </div>
       </section>
