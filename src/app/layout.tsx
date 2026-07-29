@@ -4,6 +4,8 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GsapProvider from "@/components/GsapProvider";
+import WhatsAppButton from "@/components/WhatsAppButton";
+import BackToTop from "@/components/BackToTop";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -36,6 +38,8 @@ export default function RootLayout({
           <Header />
           {children}
           <Footer />
+          <BackToTop />
+          <WhatsAppButton />
         </GsapProvider>
       </body>
     </html>

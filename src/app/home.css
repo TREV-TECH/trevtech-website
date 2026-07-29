@@ -347,3 +347,173 @@
     display: inline-block;
   }
 }
+
+/* ===== DukaKe Product Spotlight ===== */
+.product-spotlight {
+  background: var(--light);
+}
+
+.product-spotlight-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.product-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(0, 102, 204, 0.08);
+  color: var(--primary);
+  padding: 7px 16px;
+  border-radius: 100px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin-bottom: 16px;
+}
+
+.product-copy h2 {
+  font-size: 34px;
+}
+
+.product-features {
+  list-style: none;
+  margin: 22px 0 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.product-features li {
+  position: relative;
+  padding-left: 30px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.product-features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a2d5a, #27ae60);
+}
+
+.product-features li::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(45deg);
+}
+
+.product-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #1a2d5a, #27ae60);
+}
+
+.product-mockup {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, #10182f 0%, #1a2d5a 55%, #0f3d2e 100%);
+  border-radius: 20px;
+  padding: 36px 32px;
+  color: white;
+  box-shadow: 0 30px 60px rgba(10, 20, 40, 0.25);
+}
+
+.product-mockup-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(39, 174, 96, 0.4), transparent 70%);
+  top: -80px;
+  right: -60px;
+  pointer-events: none;
+}
+
+.product-mockup-badge {
+  position: relative;
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.product-mockup-badge span {
+  color: #27ae60;
+}
+
+.product-mockup-tagline {
+  position: relative;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.product-mockup-stats {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.product-mockup-stat {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.product-mockup-stat .bar {
+  flex: 1;
+  border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg, #4ade80, #27ae60);
+  transition: transform 0.3s ease;
+}
+
+.product-mockup-stat .bar:hover {
+  transform: scaleY(1.08);
+}
+
+.product-mockup-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.product-mockup-row strong {
+  color: white;
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  .product-spotlight-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-copy h2 {
+    font-size: 27px;
+  }
+}
