@@ -517,3 +517,8 @@
     font-size: 27px;
   }
 }
+
+/* ===== Technology Partners ===== */
+.tech-partners {
+  background: var(--light);
+}

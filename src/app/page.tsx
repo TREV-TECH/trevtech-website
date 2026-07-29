@@ -455,6 +455,34 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Technology Partners Section */}
+      <section className="tech-partners">
+        <div className="container">
+          <h2 style={{ textAlign: 'center' }}>Technology Partners We Build With</h2>
+          <p style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto' }}>
+            The infrastructure and platforms behind every solution we deliver.
+          </p>
+
+          <div className="partners-logo-grid">
+            <div className="partner-logo">
+              <Image src="/assets/images/safaricom.jpg" alt="Safaricom" width={120} height={60} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+            </div>
+            <div className="partner-logo">
+              <Image src="/assets/images/cloudflare.png" alt="Cloudflare" width={120} height={60} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+            </div>
+            <div className="partner-logo">
+              <Image src="/assets/images/contabo.png" alt="Contabo" width={120} height={60} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+            </div>
+            <div className="partner-logo">
+              <Image src="/assets/images/supabase.jpeg" alt="Supabase" width={120} height={60} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+            </div>
+            <div className="partner-logo">
+              <Image src="/assets/images/truehost.png" alt="Truehost" width={120} height={60} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
