@@ -155,7 +155,7 @@ export default function Footer() {
               Privacy Policy
             </Link>{' '}
             |{' '}
-            <Link href="#" style={{ color: 'rgba(255, 255, 255, 0.5)', textDecoration: 'none' }}>
+            <Link href="/pesawhiz-terms" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.5)', textDecoration: 'none' }}>
               Terms of Service
             </Link>
           </p>

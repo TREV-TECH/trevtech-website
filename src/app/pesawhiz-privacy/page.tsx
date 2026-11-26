@@ -1,152 +1,117 @@
 import type { Metadata } from 'next';
+import LegalPage, { ContactBox, H2, List } from '@/components/LegalPage';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | PesaWhiz',
-  description: 'Privacy Policy for PesaWhiz mobile banking application.',
+  description: 'How the PesaWhiz SACCO mobile banking app collects, uses and protects your personal data.',
 };
 
 export default function PesaWhizPrivacyPolicy() {
   return (
-    <section style={{ paddingTop: '150px', paddingBottom: '80px', background: '#f5f9ff', minHeight: '100vh' }}>
-      <div className="container">
-        <div style={{ maxWidth: '800px', margin: '0 auto', background: '#fff', borderRadius: '12px', padding: '48px', boxShadow: '0 4px 24px rgba(0,0,0,0.07)' }}>
-          <div style={{ marginBottom: '32px', display: 'flex', alignItems: 'center', gap: '16px' }}>
-            <div style={{ background: 'linear-gradient(135deg, #0066cc, #00aaff)', borderRadius: '10px', padding: '12px 20px' }}>
-              <span style={{ color: '#fff', fontWeight: 800, fontSize: '1.4rem', letterSpacing: '1px' }}>PesaWhiz</span>
-            </div>
-            <div>
-              <h1 style={{ fontSize: '1.6rem', marginBottom: '4px', color: '#1a1a2e' }}>Privacy Policy</h1>
-              <p style={{ margin: 0, color: '#666', fontSize: '0.9rem' }}>Effective Date: May 6, 2025 &nbsp;|&nbsp; Last Updated: May 6, 2025</p>
-            </div>
-          </div>
+    <LegalPage title="Privacy Policy" updated="November 26, 2026">
+      <p>
+        <strong>PesaWhiz</strong> is a mobile banking application that lets members of partner Savings and
+        Credit Co-operative Societies (&quot;SACCOs&quot;) access their accounts. The app is developed and
+        operated by <strong>TrevTech Solutions</strong> (&quot;we&quot;, &quot;us&quot;) on behalf of your SACCO.
+      </p>
+      <p>
+        This Privacy Policy explains what personal data the PesaWhiz app collects, why, who it is shared with,
+        and the choices you have. We process personal data in line with the Kenya Data Protection Act, 2019.
+        By using PesaWhiz you acknowledge this policy.
+      </p>
 
-          <p>
-            Welcome to <strong>PesaWhiz</strong>, a mobile banking application developed and operated by
-            TrevTech Solutions. Your privacy is important to us. This Privacy Policy explains how we collect,
-            use, disclose, and protect your personal information when you use the PesaWhiz application and
-            related services.
-          </p>
-          <p>
-            By using PesaWhiz, you agree to the terms of this Privacy Policy. If you do not agree, please
-            discontinue use of the application.
-          </p>
+      <H2>1. Data We Collect</H2>
+      <p>We only collect the data needed to open and run your SACCO account through the app:</p>
+      <List>
+        <li><strong>Identity details:</strong> full name, national ID number, and date of birth, provided when you register.</li>
+        <li><strong>Contact details:</strong> mobile phone number (required) and email address (optional).</li>
+        <li>
+          <strong>Photos for identity verification (KYC):</strong> a selfie and a photo of your identity document,
+          taken with your camera or chosen by you from your gallery during registration. The app only accesses
+          the photo you take or choose; it does not browse or upload your photo library.
+        </li>
+        <li><strong>Security information:</strong> your PIN (always encrypted before it leaves your device; we never see or store it in readable form) and the answers to your security questions used for PIN recovery.</li>
+        <li><strong>Financial information:</strong> savings and loan balances, loan applications and repayments, deposits, withdrawals, transfers, bill and airtime payments, and the M-Pesa numbers used for them.</li>
+        <li><strong>Device information:</strong> an app-generated device identifier used to recognise your trusted device, and a push notification token.</li>
+      </List>
+      <p>
+        PesaWhiz does <strong>not</strong> collect your location, contacts, call logs, SMS messages, or
+        biometric data, and does not contain advertising or advertising trackers.
+      </p>
 
-          <hr style={{ border: 'none', borderTop: '1px solid #e8eef5', margin: '28px 0' }} />
+      <H2>2. How We Use Your Data</H2>
+      <List>
+        <li>To register you and verify your identity as required by Know Your Customer (KYC) and anti-money-laundering rules.</li>
+        <li>To sign you in securely and protect your account, including one-time password (OTP) checks and device recognition.</li>
+        <li>To show your balances and statements and to process the transactions you request.</li>
+        <li>To assess and manage loan applications under your SACCO&apos;s credit policy.</li>
+        <li>To send transaction alerts, security notices and service messages by push notification or SMS.</li>
+        <li>To detect and prevent fraud and to meet legal, regulatory and audit obligations.</li>
+        <li>To provide customer support.</li>
+      </List>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>1. Information We Collect</h2>
-          <p>We collect the following categories of information to provide and improve our services:</p>
-          <ul style={{ paddingLeft: '20px', marginBottom: '16px', lineHeight: '1.9' }}>
-            <li><strong>Personal Identification Information:</strong> Full name, national ID or passport number, date of birth, gender, and profile photo.</li>
-            <li><strong>Contact Information:</strong> Phone number, email address, and physical address.</li>
-            <li><strong>Financial Information:</strong> Bank account details, mobile money wallet numbers, transaction history, account balances, and linked card information.</li>
-            <li><strong>Device Information:</strong> Device model, operating system, unique device identifiers, IP address, and mobile network information.</li>
-            <li><strong>Usage Data:</strong> App activity logs, feature interactions, session duration, and crash reports.</li>
-            <li><strong>Location Data:</strong> With your consent, we may collect approximate or precise location data to detect fraud and verify transactions.</li>
-            <li><strong>Biometric Data:</strong> Fingerprint or facial recognition data used solely for authentication purposes and stored securely on your device.</li>
-          </ul>
+      <H2>3. Who We Share Your Data With</H2>
+      <p>We do not sell your personal data. We share it only where needed to provide the service:</p>
+      <List>
+        <li><strong>Your SACCO</strong>, which holds your member account and makes lending decisions.</li>
+        <li><strong>Payment partners</strong> such as Safaricom M-Pesa and bill or airtime providers, only the details needed to complete a transaction you request.</li>
+        <li><strong>Infrastructure providers</strong> that host our systems and deliver notifications (including Google Firebase Cloud Messaging), bound by confidentiality and data protection obligations.</li>
+        <li><strong>Regulators and authorities</strong>, such as SASRA, the Financial Reporting Centre or law enforcement, when the law requires it.</li>
+      </List>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>2. How We Use Your Information</h2>
-          <p>PesaWhiz uses your information to:</p>
-          <ul style={{ paddingLeft: '20px', marginBottom: '16px', lineHeight: '1.9' }}>
-            <li>Create, verify, and manage your account.</li>
-            <li>Process financial transactions and payments securely.</li>
-            <li>Comply with Know Your Customer (KYC) and Anti-Money Laundering (AML) regulatory requirements.</li>
-            <li>Detect, prevent, and investigate fraudulent or unauthorized activity.</li>
-            <li>Provide customer support and respond to inquiries.</li>
-            <li>Send transaction notifications, security alerts, and promotional communications (with your consent).</li>
-            <li>Improve app performance, user experience, and develop new features.</li>
-            <li>Meet legal, regulatory, and audit obligations.</li>
-          </ul>
+      <H2>4. How We Protect Your Data</H2>
+      <List>
+        <li>All communication between the app and our servers uses HTTPS (TLS).</li>
+        <li>Sensitive data, including your PIN, is additionally encrypted end-to-end with AES-256-GCM and RSA-OAEP.</li>
+        <li>Sign-in requires your PIN and a one-time password, and access is tied to your registered device.</li>
+        <li>Access to member data by staff is restricted to those who need it for their role.</li>
+      </List>
+      <p>
+        No system is completely secure. Keep your PIN private, never share an OTP with anyone (including people
+        claiming to be from your SACCO), and report suspicious activity to us immediately.
+      </p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>3. How We Share Your Information</h2>
-          <p>We do not sell your personal data. We may share your information with:</p>
-          <ul style={{ paddingLeft: '20px', marginBottom: '16px', lineHeight: '1.9' }}>
-            <li><strong>Financial Partners:</strong> Banks, mobile money operators, and payment processors required to complete your transactions.</li>
-            <li><strong>Regulatory Authorities:</strong> Government agencies, financial regulators, and law enforcement when required by law.</li>
-            <li><strong>Service Providers:</strong> Trusted third-party vendors who assist in operating our infrastructure, analytics, and customer support under strict confidentiality agreements.</li>
-            <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or sale of assets, your data may be transferred to the acquiring entity.</li>
-          </ul>
+      <H2>5. How Long We Keep Data</H2>
+      <p>
+        We keep your data while your account is active. After closure, financial and KYC records are kept for
+        as long as the law requires, usually <strong>7 years</strong>, and are then deleted. Data not covered
+        by a legal retention duty, such as your push notification token, is deleted when your account is closed.
+      </p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>4. Data Security</h2>
-          <p>
-            We implement industry-standard security measures to protect your information, including:
-          </p>
-          <ul style={{ paddingLeft: '20px', marginBottom: '16px', lineHeight: '1.9' }}>
-            <li>256-bit SSL/TLS encryption for all data in transit.</li>
-            <li>AES-256 encryption for data at rest.</li>
-            <li>Multi-factor authentication (MFA) and biometric login options.</li>
-            <li>Regular security audits and penetration testing.</li>
-            <li>Strict role-based access controls for internal staff.</li>
-          </ul>
-          <p>
-            Despite our safeguards, no method of transmission over the internet is 100% secure. We encourage
-            you to keep your PIN and login credentials confidential and to report any suspicious activity immediately.
-          </p>
+      <H2 id="delete-account">6. Deleting Your Account and Data</H2>
+      <p>To request deletion of your PesaWhiz account and associated data:</p>
+      <List>
+        <li>Email <a href="mailto:support@trevtech.co.ke?subject=PesaWhiz%20account%20deletion" style={{ color: '#1f8a3e' }}>support@trevtech.co.ke</a> with the subject &quot;PesaWhiz account deletion&quot; from your registered email, or message us on WhatsApp from your registered phone number.</li>
+        <li>Include your full name and registered phone number. We may contact you to confirm your identity.</li>
+        <li>We will process the request within <strong>30 days</strong>. Your app access, device registration, notification token and security answers are deleted. Records your SACCO must keep by law (for example transaction history and KYC records) are retained only for the required period and then deleted.</li>
+      </List>
+      <p>Closing your SACCO membership itself, or withdrawing your savings, is handled by your SACCO under its by-laws.</p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>5. Data Retention</h2>
-          <p>
-            We retain your personal data for as long as your account is active or as needed to provide services.
-            We may also retain and use your information as required by applicable financial regulations, which
-            may require retention for up to <strong>7 years</strong> after account closure.
-          </p>
+      <H2>7. Your Rights</H2>
+      <p>Under the Data Protection Act, 2019 you have the right to:</p>
+      <List>
+        <li>be informed of how your data is used;</li>
+        <li>access the personal data we hold about you;</li>
+        <li>have inaccurate data corrected;</li>
+        <li>object to processing or request deletion, subject to legal retention duties;</li>
+        <li>lodge a complaint with the Office of the Data Protection Commissioner (ODPC).</li>
+      </List>
+      <p>To exercise these rights, contact us using the details below.</p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>6. Your Rights</h2>
-          <p>Depending on your jurisdiction, you may have the right to:</p>
-          <ul style={{ paddingLeft: '20px', marginBottom: '16px', lineHeight: '1.9' }}>
-            <li>Access the personal data we hold about you.</li>
-            <li>Request correction of inaccurate or incomplete information.</li>
-            <li>Request deletion of your data, subject to legal and regulatory retention requirements.</li>
-            <li>Withdraw consent for optional data processing (e.g., marketing communications).</li>
-            <li>Lodge a complaint with a relevant data protection authority.</li>
-          </ul>
-          <p>
-            To exercise any of these rights, contact us at <strong>privacy@pesawhiz.com</strong>.
-          </p>
+      <H2>8. Children</H2>
+      <p>
+        PesaWhiz is only for SACCO members aged <strong>18 and over</strong>. We do not knowingly collect data
+        from anyone under 18. If you believe a minor has registered, contact us and we will remove the data.
+      </p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>7. Cookies and Tracking Technologies</h2>
-          <p>
-            The PesaWhiz mobile app does not use browser cookies. We may use in-app analytics SDKs to
-            collect anonymized usage data to improve our services. You can opt out of analytics tracking
-            in the app settings under <em>Privacy &amp; Data</em>.
-          </p>
+      <H2>9. Changes to This Policy</H2>
+      <p>
+        We may update this policy when our practices or the law change. We will notify you in the app before
+        significant changes take effect, and the date at the top of this page will show the latest version.
+      </p>
 
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>8. Third-Party Links</h2>
-          <p>
-            PesaWhiz may contain links to third-party websites or services. We are not responsible for the
-            privacy practices of those third parties and encourage you to review their privacy policies before
-            sharing any information.
-          </p>
-
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>9. Children&apos;s Privacy</h2>
-          <p>
-            PesaWhiz is not intended for use by individuals under the age of <strong>18</strong>. We do not
-            knowingly collect personal information from minors. If you believe a minor has provided us with
-            personal data, please contact us immediately and we will delete the information promptly.
-          </p>
-
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>10. Changes to This Policy</h2>
-          <p>
-            We may update this Privacy Policy from time to time to reflect changes in our practices or legal
-            requirements. We will notify you of significant changes via in-app notification or email at least
-            <strong> 14 days</strong> before changes take effect. Your continued use of PesaWhiz after
-            the effective date constitutes acceptance of the updated policy.
-          </p>
-
-          <h2 style={{ fontSize: '1.2rem', color: '#0066cc', marginBottom: '12px' }}>11. Contact Us</h2>
-          <p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
-          <div style={{ background: '#f0f6ff', borderRadius: '8px', padding: '20px', marginTop: '8px', lineHeight: '2' }}>
-            <strong>PesaWhiz — TrevTech Solutions</strong><br />
-            Email: <a href="mailto:privacy@pesawhiz.com" style={{ color: '#0066cc' }}>privacy@pesawhiz.com</a><br />
-            Phone: +254 700 000 000<br />
-            Address: Nairobi, Kenya
-          </div>
-
-          <hr style={{ border: 'none', borderTop: '1px solid #e8eef5', margin: '32px 0 20px' }} />
-          <p style={{ fontSize: '0.85rem', color: '#888', textAlign: 'center', margin: 0 }}>
-            © 2025 PesaWhiz — TrevTech Solutions. All rights reserved.
-          </p>
-        </div>
-      </div>
-    </section>
+      <H2>10. Contact Us</H2>
+      <ContactBox />
+    </LegalPage>
   );
 }
